@@ -11,7 +11,7 @@
         margin: 10px;
       }
 
-      ul {
+      ul.horizontal {
         list-style-type: none;
         margin: 0;
         padding: 0;
@@ -19,7 +19,7 @@
         background-color: #455b49;
       }
 
-      ul li a {
+      ul.horizontal li a {
         float: right;
         display: block;
         color: white;
@@ -31,31 +31,74 @@
         font-variant: small-caps;
       }
 
-      ul li a:hover:not(.highlight) {
+      ul.horizontal li a:hover:not(.highlight) {
         background-color: #111111;
       }
 
-      ul li a.highlight {
+      ul.horizontal li a.highlight {
         background-color: #03412a;
       }
 
-      ul {
+      ul.horizontal {
         position: fixed;
         top: 0;
         width: 100%;
       }
       
+      ul.vertical {
+        list-style-type: none;
+        margin-top: 100px;
+        padding: 0;
+        width: 200px;
+        background-color: #f1f1f1;
+        border: 1px solid #555555;
+      }
+
+      ul.vertical li a {
+        display: block;
+        color: black;
+        padding: 8px 16px;
+        text-decoration: none;
+      }
+
+      ul.vertical li {
+        text-align: center;
+        border-bottom: 1px solid #555555;
+      }
+
+      ul.vertical li:last-child {
+        border-bottom: none;
+      }
+
+      ul.vertical li a.active {
+        background-color: #04AA6D;
+        color: white;
+      }
+
+      ul.vertical li a:hover:not(.active) {
+        background-color: #555555;
+        color: white;
+      }
+
     </style>
   </head>
   <body>
 
-    <ul>
+    <ul class="horizontal">
       <li><a href="info.html">Info</a></li>
       <li><a class="highlight" href="module2.html">Module</a></li>
       <li><a href="index.html">Home</a></li>
     </ul>
 
-    <h2>Module</h2>
+    <ul class="vertical">
+      <li><a href="module1.html">Module 1</a></li>
+      <li><a class="active" href="module2.html">Module 2</a></li>
+      <li><a href="module3.html">Module 3</a></li>
+      <li><a href="finalquiz.html">Final</a></li>
+    </ul>
+
+
+    <h2>Module 2</h2>
 
     <p>This is the module page.</p>
 
