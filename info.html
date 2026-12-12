@@ -1,52 +1,13 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <style>
-      body {
-        margin: 0;
-        padding: 0;
-      }
-
-      h2, p {
-        margin: 10px;
-      }
-
-      ul {
-        list-style-type: none;
-        margin: 0;
-        padding: 0;
-        overflow: hidden;
-        background-color: #455b49;
-      }
-
-      ul li a {
-        float: right;
-        display: block;
-        color: white;
-        text-align: center;
-        padding: 14px 35px;
-        text-decoration: none;
-        font-family: sans-serif;
-        font-weight: 600;
-        font-variant: small-caps;
-      }
-
-      ul li a:hover {
-        background-color: #111111;
-      }
-    </style>
+    <link rel="stylesheet" href="css/top-nav-bar.css">
+    <script src="js/top-nav-bar.js" defer></script>
   </head>
-  <body>
-
-    <ul>
-      <li><a href="info.html">Info</a></li>
-      <li><a href="module.html">Module</a></li>
-      <li><a href="index.html">Home</a></li>
-    </ul>
+  <body data-page="info">
+    <div id="site-navigation"></div>
 
     <h2>Info</h2>
-
     <p>This is the info page.</p>
-
   </body>
 </html>
