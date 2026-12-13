@@ -1,13 +1,63 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <link rel="stylesheet" href="css/top-nav-bar.css">
-    <script src="js/top-nav-bar.js" defer></script>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      h2, p {
+        margin: 10px;
+      }
+
+      ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background-color: #455b49;
+      }
+
+      ul li a {
+        float: right;
+        display: block;
+        color: white;
+        text-align: center;
+        padding: 14px 35px;
+        text-decoration: none;
+        font-family: sans-serif;
+        font-weight: 600;
+        font-variant: small-caps;
+      }
+
+      ul li a:hover:not(.highlight) {
+        background-color: #111111;
+      }
+
+      ul li a.highlight {
+        background-color: #03412a;
+      }
+
+      ul {
+        position: fixed;
+        top: 0;
+        width: 100%;
+      }
+
+    </style>
   </head>
-  <body data-page="home">
-    <div id="site-navigation"></div>
+  <body>
+
+    <ul>
+      <li><a href="info.html">Info</a></li>
+      <li><a href="module1.html">Module</a></li>
+      <li><a class="highlight" href="index.html">Home</a></li>
+    </ul>
 
     <h2>Home</h2>
+
     <p>This is the home page. Aka index.html</p>
+
   </body>
 </html>
