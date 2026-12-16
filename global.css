@@ -121,3 +121,35 @@ iframe {
   transform: scale(0.99)
 }
 
+.accordion-item {
+  background-color: #E2E8F0;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.accordion-item:active {
+  transform: scale(0.99);
+}
+
+.accordion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 65px;
+  box-sizing: border-box;
+  padding: 0 20px;
+  background-color: #E2E8F0;
+  color: #555555;
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  outline: none;
+  transition: background-color 0.2s ease;
+}
+
