@@ -43,18 +43,27 @@ ul.horizontal {
   }
       
 ul.vertical {
+    position: fixed;
+    top: 48px;
+    bottom: 0;
+    left: 0;
     list-style-type: none;
     margin: 0;
-    padding: 60px 0 0 0;
+    padding: 0;
     width: 200px;
     height: 100vh;
     position: fixed;
-    top: 0;
     left: 0;
     background-color: #f1f1f1;
-    border: none;
+    border: 1px solid #555555;
     box-sizing: border-box;
+    overflow-y: auto;
     z-index: 1;
+  }
+
+main {
+    margin-left: 200px;
+    padding-top: 48px;
   }
 
 ul.vertical li a {
@@ -67,6 +76,68 @@ ul.vertical li a {
 ul.vertical li {
     text-align: center;
     border-bottom: 1px solid #555555;
+  }
+
+ul.vertical li.module-nav-item {
+    text-align: left;
+  }
+
+ul.vertical .module-nav-heading {
+    display: flex;
+    align-items: stretch;
+  }
+
+ul.vertical .module-nav-heading a {
+    flex: 1;
+    min-width: 0;
+  }
+
+ul.vertical .module-toggle {
+    width: 40px;
+    border: 0;
+    border-left: 1px solid #cccccc;
+    background-color: #f1f1f1;
+    color: black;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+ul.vertical .module-toggle::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(-45deg);
+    transition: transform 0.15s ease;
+  }
+
+ul.vertical .module-toggle[aria-expanded="true"]::before {
+    transform: rotate(45deg);
+  }
+
+ul.vertical .module-toggle:hover,
+ul.vertical .module-toggle:focus-visible {
+    background-color: #555555;
+    color: white;
+  }
+
+ul.vertical ul.module-submenu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #e5e5e5;
+  }
+
+ul.vertical .module-submenu li a {
+    padding-left: 32px;
+    text-align: left;
+  }
+
+ul.vertical .module-submenu[hidden] {
+    display: none;
   }
 
 ul.vertical li:last-child {
