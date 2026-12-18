@@ -2,6 +2,7 @@
 <html>
   <head>
     <link rel="stylesheet" type="text/css" href="global.css">
+    <script src="global.js" defer></script>
   </head>
   <body>
 
@@ -12,28 +13,60 @@
     </ul>
 
     <ul class="vertical">
-      <li><a class="active" href="module1.html">Module 1</a></li>
-      <li><a href="module2.html">Module 2</a></li>
-      <li><a href="module3.html">Module 3</a></li>
-      <li><a href="finalquiz.html">Final</a></li>
+      <li class="module-nav-item">
+        <div class="module-nav-heading">
+          <a class="active" href="module1.html">Module 1</a>
+          <button class="module-toggle" type="button" aria-expanded="false" aria-controls="module1-links" aria-label="Show Module 1 links"></button>
+        </div>
+        <ul class="module-submenu" id="module1-links" hidden>
+          <li><a href="videos/module1vid.html">Video</a></li>
+          <li><a href="reading/module1reading.html">Reading</a></li>
+          <li><a href="quizzes/quiz1.html">Quiz</a></li>
+        </ul>
+      </li>
+      <li class="module-nav-item">
+        <div class="module-nav-heading">
+          <a href="module2.html">Module 2</a>
+          <button class="module-toggle" type="button" aria-expanded="false" aria-controls="module2-links" aria-label="Show Module 2 links"></button>
+        </div>
+        <ul class="module-submenu" id="module2-links" hidden>
+          <li><a href="videos/module2vid.html">Video</a></li>
+          <li><a href="reading/module2reading.html">Reading</a></li>
+          <li><a href="quizzes/quiz2.html">Quiz</a></li>
+        </ul>
+      </li>
+      <li class="module-nav-item">
+        <div class="module-nav-heading">
+          <a href="module3.html">Module 3</a>
+          <button class="module-toggle" type="button" aria-expanded="false" aria-controls="module3-links" aria-label="Show Module 3 links"></button>
+        </div>
+        <ul class="module-submenu" id="module3-links" hidden>
+          <li><a href="videos/module3vid.html">Video</a></li>
+          <li><a href="reading/module3reading.html">Reading</a></li>
+          <li><a href="quizzes/quiz3.html">Quiz</a></li>
+        </ul>
+      </li>
+      <li><a href="quizzes/finalquiz.html">Final</a></li>
     </ul>
 
 
-    <iframe
-      width="100%"
-      height="400"
-      src="https://www.youtube.com/embed/6zJxGPh2IIg"
-      title="Module 1 - What is AI?"
-      frameborder="0"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
+    <main>
+      <iframe
+        width="100%"
+        height="400"
+        src="https://www.youtube.com/embed/6zJxGPh2IIg"
+        title="Module 1 - What is AI?"
+        frameborder="0"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
 
 
-    <h2>Module 1</h2>
+      <h2>Module 1</h2>
 
-    <p>This is the module page.</p>
+      <p>This is the module page.</p>
+    </main>
 
   </body>
 </html>
