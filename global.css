@@ -207,7 +207,7 @@ iframe {
 .accordion {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   width: 100%;
   min-height: 65px;
   box-sizing: border-box;
@@ -222,6 +222,7 @@ iframe {
   text-align: center;
   outline: none;
   transition: background-color 0.2s ease;
+  position: relative;
 }
 
 .active, .accordion:hover {
@@ -234,6 +235,8 @@ iframe {
   font-weight: 600;
   font-size: 20px;
   margin-left: 12px;
+  position: absolute;
+  right: 20px;
 }
 
 .active:after {
@@ -246,6 +249,17 @@ iframe {
   max-height: 0;
   overflow: hidden;
   transition: max-height 0.3s ease-out;
+  width: fit-content;
+  margin: 0 auto;
+  text-align: left;
+  line-height: 1.8;
+}
+
+.panel-inner p {
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 25px;
 }
 
 .panel-inner {
@@ -253,7 +267,10 @@ iframe {
 }
 
 .panel ul {
-  line-height: 1.6;
-  padding-left: 20px;
-  margin: 0;
+  line-height: 2;
+  padding-left: 25px;
+  margin: 0 auto;
+  text-align: left;
+  width: fit-content;
+  font-size: 17px;
 }
